@@ -17,8 +17,8 @@
     "format": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "@types/node": "26.6.5",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "26.6.6",
     "lightningcss": "1.33.0",
     "typescript": "^7",
     "vite": "^8"
